@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cm.css">
+    <title>Services - community management</title>
+</head>
+<body>
+    
+    <section class="service-section" id="community">
+  <div class="container">
+    <h2 class="section-title">Community Management</h2>
+    <p class="section-description">
+      Créez un lien fort avec votre audience grâce à une gestion stratégique et humaine de vos réseaux sociaux.
+    </p>
+
+    <div class="service-content">
+      <div class="service-text">
+        <h3>Ce que je propose :</h3>
+        <ul>
+          <li>📅 Élaboration de calendrier éditorial</li>
+          <li>✍️ Création de contenus engageants (textes, visuels, stories)</li>
+          <li>🧠 Veille concurrentielle et sectorielle</li>
+          <li>📈 Analyse des performances et ajustements</li>
+          <li>💬 Gestion des messages, commentaires et de la communauté</li>
+        </ul>
+
+        <p class="call-to-action">
+          Que vous lanciez une marque ou que vous souhaitiez dynamiser votre présence en ligne, je suis là pour faire rayonner votre voix !
+        </p>
+
+        <div class="bnt">
+            <button class="btn-devis" onclick="window.open('https://wa.me/243899121773?text=Bonjour%2C+je+souhaite+demander+un+devis+pour+vos+services+de+Community+Management', '_blank')">
+              Demander un devis
+            </button>
+
+
+            <button id="boutonretour">Retourner en arrière</button>
+        </div>
+      </div>
+
+      <div class="service-image">
+        <img src="images/community-management.jpg" alt="Community Management" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+    // Attends que le DOM soit complètement chargé
+document.addEventListener('DOMContentLoaded', function() {
+    const bouton = document.getElementById('boutonretour');
+
+    bouton.addEventListener('click', function() {
+        // Redirige vers une autre page
+        window.location.href = 'index.php';
+
+        // Si tu veux ouvrir dans un nouvel onglet :
+        // window.open('ma_nouvelle_page.html', '_blank');
+    });
+});
+</script>
+</body>
+</html>
