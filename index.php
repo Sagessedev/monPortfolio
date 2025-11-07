@@ -167,6 +167,12 @@
         <p><strong>SaaS Financier</strong> – Suivi de budget personnel</p>
         <a href="maintenance.html">Voir le projet</a>
       </div>
+
+      <div class="project-card">
+        <img src="images/snapface.png" alt="Web Project 3">
+        <p><strong>Snapface app</strong> – Une application web d'affichage et partage de cartes photos.</p>
+        <a href="web3.html">Voir le projet</a>
+      </div>
       <!-- Tu peux en ajouter d'autres -->
     </div>
   </div>
@@ -223,27 +229,6 @@
     ✅ Formulaire envoyé avec succès !
   </div>
 </section>
-
-
-
-<script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta/dist/vanta.net.min.js"></script>
-  <script>
-    VANTA.NET({
-      el: "#vanta-bg",
-      mouseControls: true,
-      touchControls: true,
-      minHeight: 200.00,
-      minWidth: 200.00,
-      scale: 1.00,
-      scaleMobile: 1.00,
-      color: 0x33ccff,         // couleur des lignes
-      backgroundColor: 0x0a0a0a, // fond sombre
-      points: 10.00,
-      maxDistance: 22.00,
-      spacing: 15.00
-    })
-  </script>
 
 <script>
   function closePopup() {
